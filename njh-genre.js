@@ -77,8 +77,7 @@ tech:[
 narration:[
 {k:'yt',id:'JaPl-KvAeoo',b:'Stepping Stone of San Diego',t:'50th Anniversary: Before and After'},
 {k:'vm',src:NJHV+'video-grvty-brand-film.mp4',poster:NJHV+'poster-grvty-brand-film.jpg',b:'GRVTY',t:'Brand Film'},
-{k:'vm',src:NJHV+'video-mss-nitrocube.mp4',poster:NJHV+'poster-mss-nitrocube.jpg',b:'MSS',t:'NitroCube 3D Product Animation'},
-{k:'vm',src:NJHV+'video-gpd-alone.mp4',poster:NJHV+'poster-gpd-alone.jpg',b:'GPD Group',t:'GPD Alone'}],
+{k:'vm',src:NJHV+'video-mss-nitrocube.mp4',poster:NJHV+'poster-mss-nitrocube.jpg',b:'MSS',t:'NitroCube 3D Product Animation'}],
 medical:[
 {k:'vm',src:NJHV+'video-qmb-if-then.mp4',poster:NJHV+'poster-qmb-if-then.jpg',b:'QMB',t:'If Then'},
 {k:'vm',src:NJHV+'video-qmb-every-document.mp4',poster:NJHV+'poster-qmb-every-document.jpg',b:'QMB',t:'Every Document Has a History'}]};
